@@ -1,1 +1,58 @@
 @import "tailwindcss";
+
+@theme {
+  --color-steel-blue: #3f7cac;
+  --color-steel-blue-100: #0d1922;
+  --color-steel-blue-200: #193245;
+  --color-steel-blue-300: #264b67;
+  --color-steel-blue-400: #336489;
+  --color-steel-blue-500: #3f7cac;
+  --color-steel-blue-600: #5e98c4;
+  --color-steel-blue-700: #86b1d2;
+  --color-steel-blue-800: #afcbe1;
+  --color-steel-blue-900: #d7e5f0;
+
+  --color-cadet-gray: #95afba;
+  --color-cadet-gray-100: #1b2429;
+  --color-cadet-gray-200: #354951;
+  --color-cadet-gray-300: #506d7a;
+  --color-cadet-gray-400: #6d91a0;
+  --color-cadet-gray-500: #95afba;
+  --color-cadet-gray-600: #abbfc8;
+  --color-cadet-gray-700: #c0cfd6;
+  --color-cadet-gray-800: #d5dfe4;
+  --color-cadet-gray-900: #eaeff1;
+
+  --color-sage: #bdc4a7;
+  --color-sage-100: #282b1d;
+  --color-sage-200: #50573a;
+  --color-sage-300: #788257;
+  --color-sage-400: #9da77b;
+  --color-sage-500: #bdc4a7;
+  --color-sage-600: #cad0b8;
+  --color-sage-700: #d7dcca;
+  --color-sage-800: #e5e7dc;
+  --color-sage-900: #f2f3ed;
+
+  --color-tea-green: #d5e1a3;
+  --color-tea-green-100: #333b13;
+  --color-tea-green-200: #657526;
+  --color-tea-green-300: #98b039;
+  --color-tea-green-400: #bace68;
+  --color-tea-green-500: #d5e1a3;
+  --color-tea-green-600: #dde7b5;
+  --color-tea-green-700: #e6edc8;
+  --color-tea-green-800: #eef3da;
+  --color-tea-green-900: #f7f9ed;
+
+  --color-mindaro: #e2f89c;
+  --color-mindaro-100: #3b4b05;
+  --color-mindaro-200: #76970a;
+  --color-mindaro-300: #b1e210;
+  --color-mindaro-400: #cdf350;
+  --color-mindaro-500: #e2f89c;
+  --color-mindaro-600: #e8f9af;
+  --color-mindaro-700: #eefbc3;
+  --color-mindaro-800: #f4fcd7;
+  --color-mindaro-900: #f9feeb;
+}
